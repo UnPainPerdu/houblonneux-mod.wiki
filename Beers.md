@@ -16,10 +16,10 @@ This is **always** this power relation :
 
 # Current avaible beer mark : 
 
-[Emerald Call]()
-[Worm Hole]()
-[Gros Gueuleton]()
-[Pain Dieux]()
-[Real Dwarve]()
-[Pied De Géants]()
-[La Blanche De Chez Nous]()
+- [Emerald Call]()
+- [Worm Hole]()
+- [Gros Gueuleton]()
+- [Pain Dieux]()
+- [Real Dwarve]()
+- [Pied De Géants]()
+- [La Blanche De Chez Nous]()
