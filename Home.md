@@ -2,7 +2,7 @@
 
 
 # Welcome to the Houblonneux wiki!
-Use lateral penel to find what you need.
+Use lateral sidebares to find what you need.
 
 General informations that does not deserve their own page will land here.
 
