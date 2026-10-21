@@ -22,4 +22,4 @@ It can't be bonemealed to get more flowers.
 
 ## Use
 
-You can craft it into lupuline hop, the main ingredient for all beers
+You can craft the flowers into lupuline hops, the main ingredient for all beers
