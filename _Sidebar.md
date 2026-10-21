@@ -11,3 +11,4 @@
   - [Coaster](https://github.com/UnPainPerdu/houblonneux-mod/wiki/Coaster)
   - [Hop](https://github.com/UnPainPerdu/houblonneux-mod/wiki/Hop)
   - [Brewing Barrel](https://github.com/UnPainPerdu/houblonneux-mod/wiki/Brewing-Barrel)
+  - [Beer Dispenser](https://github.com/UnPainPerdu/houblonneux-mod/wiki/Beer-Dispenser)
