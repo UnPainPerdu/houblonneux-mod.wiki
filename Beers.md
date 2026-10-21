@@ -14,4 +14,12 @@ This is **always** this power relation :
 
 *Bottle < Glass < Mug*
 
-#
+# Current avaible beer mark : 
+
+[Emerald Call]()
+[Worm Hole]()
+[Gros Gueuleton]()
+[Pain Dieux]()
+[Real Dwarve]()
+[Pied De Géants]()
+[La Blanche De Chez Nous]()
