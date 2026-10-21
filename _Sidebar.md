@@ -1,4 +1,4 @@
-# Houblonneux
+# [Houblonneux](https://github.com/UnPainPerdu/houblonneux-mod/wiki)
 - ## [Beers](https://github.com/UnPainPerdu/houblonneux-mod/wiki/Beers)
   - [Emerald Call](https://github.com/UnPainPerdu/houblonneux-mod/wiki/Emerald-Call)
   - [Worm Hole](https://github.com/UnPainPerdu/houblonneux-mod/wiki/Worm-Hole)
