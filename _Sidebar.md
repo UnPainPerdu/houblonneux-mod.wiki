@@ -9,3 +9,4 @@
   - [La Blanche De Chez Nous](https://github.com/UnPainPerdu/houblonneux-mod/wiki/La-Blanche-De-Chez-Nous)
 - ## Blocks
   - [Coaster](https://github.com/UnPainPerdu/houblonneux-mod/wiki/Coaster)
+  - [Hop](https://github.com/UnPainPerdu/houblonneux-mod/wiki/Hop)
