@@ -7,3 +7,5 @@
   - [Real Dwarve](https://github.com/UnPainPerdu/houblonneux-mod/wiki/Real-Dwarve)
   - [Pied De Géants](https://github.com/UnPainPerdu/houblonneux-mod/wiki/Pied-De-Géants)
   - [La Blanche De Chez Nous](https://github.com/UnPainPerdu/houblonneux-mod/wiki/La-Blanche-De-Chez-Nous)
+- Blocks
+  - [Coaster](https://github.com/UnPainPerdu/houblonneux-mod/wiki/Coaster)
